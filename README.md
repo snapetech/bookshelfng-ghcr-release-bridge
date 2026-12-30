@@ -1,5 +1,11 @@
 # BookshelfNG GHCR release bridge
 
+[Migration](https://github.com/snapetech-org/chaptarrng/blob/main/docs/MIGRATE_FROM_BOOKSHELFNG.md) · [Release safeguards](#how-the-aliases-work) · [Operator setup](#one-time-github-setup) · [Test locally](#local-validation)
+
+If you run BookshelfNG, start with the [ChaptarrNG migration guide](https://github.com/snapetech-org/chaptarrng/blob/main/docs/MIGRATE_FROM_BOOKSHELFNG.md). Record your metadata provider and save a restorable backup before updating a moving tag.
+
+## How the aliases work
+
 This repository republishes the exact multi-architecture digest of the ordinary ChaptarrNG release image under the mutable legacy BookshelfNG GHCR tags. The `latest`, `main`, `master`, `hardcover`, and `softcover` tags all resolve to the same standard image. They are retained as pull identities only; no compatibility image or second ChaptarrNG build is created, and versioned or pinned tags are left untouched.
 
 The bridge accepts only a `repository_dispatch` event from the ChaptarrNG release workflow with a strict semantic version, source commit, and one `sha256:` digest for the standard image. It refuses a release unless that exact version is the current latest stable ChaptarrNG release. A shared concurrency group prevents simultaneous updates to the moving aliases. The destination and fixed tag list are defined in the script. Every published alias is checked against the same source digest; a mismatch fails the run.
