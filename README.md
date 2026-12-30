@@ -1,5 +1,15 @@
 # BookshelfNG GHCR release bridge
 
+<p align="center">
+  <a href="https://github.com/snapetech/bookshelfng-ghcr-release-bridge/actions/workflows/publish.yml"><img src="https://github.com/snapetech/bookshelfng-ghcr-release-bridge/actions/workflows/publish.yml/badge.svg" alt="GHCR alias publication status"></a>
+  <a href="https://github.com/snapetech/bookshelfng-ghcr-release-bridge/actions/workflows/test.yml"><img src="https://github.com/snapetech/bookshelfng-ghcr-release-bridge/actions/workflows/test.yml/badge.svg" alt="Bridge tests status"></a>
+  <a href="#how-the-aliases-work"><img src="https://img.shields.io/badge/GHCR-legacy%20tags-007ec6?logo=docker&amp;logoColor=white" alt="GHCR legacy tags"></a>
+  <br>
+  <a href="https://github.com/snapetech-org/chaptarrng/releases/latest"><img src="https://img.shields.io/badge/source-ChaptarrNG-864eb5?logo=github&amp;logoColor=white" alt="source ChaptarrNG"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-de5a32" alt="license GPL-3.0"></a>
+  <a href="https://github.com/snapetech-org/chaptarrng/blob/main/docs/MIGRATE_FROM_BOOKSHELFNG.md"><img src="https://img.shields.io/badge/migration-guide-5865f2" alt="migration guide"></a>
+</p>
+
 [Migration](https://github.com/snapetech-org/chaptarrng/blob/main/docs/MIGRATE_FROM_BOOKSHELFNG.md) · [Release safeguards](#how-the-aliases-work) · [Operator setup](#one-time-github-setup) · [Test locally](#local-validation)
 
 If you run BookshelfNG, start with the [ChaptarrNG migration guide](https://github.com/snapetech-org/chaptarrng/blob/main/docs/MIGRATE_FROM_BOOKSHELFNG.md). Record your metadata provider and save a restorable backup before updating a moving tag.
